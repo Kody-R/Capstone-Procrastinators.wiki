@@ -1,5 +1,9 @@
 # Overview
+This desktop application will be able to connect to your web browser and mobile device to block specified websites and application.
 To start the desktop application:
 1. Navigate to the root folder via CLI.
 2. Enter `npm run start`
+
+## WebSocket Server
+
 
