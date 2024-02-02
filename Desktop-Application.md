@@ -10,3 +10,13 @@ This allows the desktop application to connect to the web extension and relay th
 
 To send the websites to block we use `const webSites = 'https://www.youtube.com/, https://www.facebook.com/';
         ws.send(webSites);`
+
+## Navigation
+Navigating the application uses buttons to change between pages. There is currently a callback on the websocket server when a message is received from the
+web extension. 
+
+`ws.on('message', (message) => {
+            console.log('Recieved from extension', message);
+            console.log("decode message", message);
+            mainWindow.loadFile("./PAGES/Welcome.html");
+        });`
