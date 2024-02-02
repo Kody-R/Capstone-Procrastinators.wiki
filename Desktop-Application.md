@@ -5,4 +5,4 @@ To start the desktop application:
 2. Enter `npm run start`
 
 ## WebSocket Server
-An http server is created with 'const server = http.createServer();'. Then a WebSocket server is created with 'const wss = new WebSocket.Server({ server });'.
+An http server is created with `const server = http.createServer();`. Then a WebSocket server is created with `const wss = new WebSocket.Server({ server });`.
