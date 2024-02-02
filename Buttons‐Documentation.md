@@ -1,6 +1,6 @@
 #Button Documentation:**
 
-##HTML-----------------------------------------------------------------**
+##HTML-----------------------------------------------------------------
 
 Implementing buttons for the desktop application requires 4 different files to operate. To start add a button to the body of the html with:
 `    <button id="toMobileSelect" class="continue">Continue</button>
@@ -8,7 +8,7 @@ Implementing buttons for the desktop application requires 4 different files to o
 
 The `id="toMobileSelect` is used within the render process to find the specific button with the id=`toMobileSelect`. Once this has been set up, create a render process javascript file. Example `renderer.js`.
 
-##renderer.js----------------------------------------------------------**
+##renderer.js----------------------------------------------------------
 
 Inside `renderer.js` you will need to find the button you just created. To do this you will do the following: `const toMobileSelect = document.getElementById('toMobileSelect')
 ` where the id is the id set in the html file.
@@ -25,7 +25,7 @@ Where `toMobile` is the callback function for when the button is pressed. An exa
 
 For this button there are no parameters being passed into the function. The line `await window.versions.toMobile()` will be setup in the next file `preload.js`
 
-##preload.js----------------------------------------------------------**
+##preload.js----------------------------------------------------------
 
 `preload.js` is used for communication between the render and main processes in electron. We can invoke the event with the following lines: 
 
@@ -37,7 +37,7 @@ contextBridge.exposeInMainWorld('versions', {
 
 What it does is when `await window.versions.toMobile()` is called from the renderer process, it sends an event which is being listened to from `main.js`
 
-##main.js---------------------------------------------------------------**
+##main.js---------------------------------------------------------------
 
 Finally inside the `main.js` file which is the main process you can respond to the event with the following: 
 
