@@ -20,3 +20,5 @@ web extension.
             console.log("decode message", message);
             mainWindow.loadFile("./PAGES/Welcome.html");
         });`
+
+Once a connection has been made with the web extension it transitions to the welcome page of the application.
