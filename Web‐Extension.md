@@ -1,10 +1,28 @@
-The Web-Extension module is hard coded to block youtube.com by partial and full domain name as well as through keyword searches. It will redirect to google.com currently once youtube's domain name is searched and once it is, google.com will appear in place of the youtube.com search. Currently the block list is set through a defined list in the code base which can be expanded upon or reduced to nothing if desired. 
+# Overview
+The Web-Extension will receive a message from the desktop application that will then be initialized as the block list for the web extension. Once the block list is received the extension will then redirect from those web sites in the list or will display a message saying the web site has been blocked. 
 
-manifest.json:
---Contains--
-The basic permissions needed for the web extension along with versions of the manifest and extension. 
-Also lists the main javascript file to be called which is script.js in this case and the rule set to be used for matching the criteria of the block list and domain searches. 
 
-script.js:
---Contains--
-The 3 functions used to filter searches by partial and full domain names as well as keyword searches. The 3 functions are called with the searches filtering the youtube.com domain search and redirecting to google.com when a match happens.  
+## content.js
+This file contains the functions to block and redirect from the web sites in the block list, with this script being the centralized java script file for the extension it also contains the listener and general connection pieces to get the extension to interact with the desktop application. 
+
+### findString() - This function searches the window object for text and if it finds a match between the URL and text from inside the HTML of the web page it will display a "This site is blocked" message instead of the normal web page. 
+
+### findURL() - This function will check the URL of the searched webpage and redirect to google.com if the URLs match. 
+### findAllURL() - This function will also check the URL of the searched webpage but it goes a step further and will check against an exact match of the URLs and if they match will display a "Domain is blocked" message.
+
+### The function calls for the web sites in the block list are nested inside of a for loop in order to grab each website sent from the desktop application correctly. 
+
+
+## script.js
+This script contains the major chunk of the logic of the interactions with the web socket server used to connect the web extension and desktop application. 
+
+### chrome.runtime.onInstalled.addListener() - This function will start the connection to the web socket server once the web extension has been installed. 
+
+### socket.onmessage() - This function handles the messages sent from the desktop application to the web extension and once a message is received it will then initialize and log the block list into the console and send it back to the desktop application for verification. 
+
+### socket.onclose() - This handles the closing of the web socket connection between the desktop application and the web extension and will log that closing or error if the extension fails to connect to the desktop application. 
+
+
+## manifest.json
+This is the required manifest file for the extension to be able to be downloaded and also lists the permissions required and declaring of the scripts with their general functionalities so that they can run in accordance to what they are supposed to do. 
+
