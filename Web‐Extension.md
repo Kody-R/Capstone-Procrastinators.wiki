@@ -15,7 +15,7 @@ This file contains the functions to block and redirect from the web sites in the
 - This function will also check the URL of the searched webpage but it goes a step further and will check against an exact match of the URLs and if they match will display a "Domain is blocked" message.
 
 ### Nested function calls
-- The function calls for the web sites in the block list are nested inside of a for loop in order to grab each website sent from the desktop application correctly. 
+- The function calls for the web sites in the block list are nested inside of a for loop in order to grab each website sent from the desktop application correctly. Also parses the time from the message in order to set the timer object on the extension side and begin blocking websites and also unblock them when the timer ends. 
 
 
 ## script.js
