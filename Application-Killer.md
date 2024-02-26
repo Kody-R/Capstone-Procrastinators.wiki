@@ -9,13 +9,7 @@ Class Structure:
   terminateProcess: Method to forcefully terminate a process using its PID.
 
 How It Works:
-The program starts by populating the bannedProcesses list with the names of processes that are to be terminated.
-It then creates a timer that executes a task every few seconds (specified interval) to check for running processes.
-Inside the task, it executes the tasklist command to get a list of all running processes.
-For each line in the output of tasklist, it checks if the process name matches any of the banned processes.
-If a match is found, it extracts the PID of the process and terminates it using the taskkill command.
-The termination process is done forcefully (/F flag) to ensure the process is terminated even if it is not responding.
-Upon successful termination, a message is printed indicating that a process has been terminated.
+The program starts by populating the bannedProcesses list with the names of processes that are to be terminated. It then creates a timer that executes a task every few seconds (specified interval) to check for running processes. Inside the task, it executes the tasklist command to get a list of all running processes. For each line in the output of tasklist, it checks if the process name matches any of the banned processes. If a match is found, it extracts the PID of the process and terminates it using the taskkill command. The termination process is done forcefully (/F flag) to ensure the process is terminated even if it is not responding. Upon successful termination, a message is printed indicating that a process has been terminated.
 
 Usage:
 1. Compile the Java code using javac AppKiller.java.
