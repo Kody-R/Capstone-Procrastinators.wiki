@@ -2,19 +2,19 @@
 
 ## Functions
 
-### `main(String[] args)`
+`main(String[] args)`
 
 This function initializes the list of banned processes (bannedProcesses) with the names of processes to be terminated. Creates a Timer object and schedules a TimerTask to run the checkAndTerminateProcesses() method periodically.
 
-### `checkAndTerminateProcesses()`
+`checkAndTerminateProcesses()`
 
 This method is responsible for checking running processes and terminating the banned ones. It executes the tasklist command using ProcessBuilder to get a list of all running processes. Reads the output of tasklist command line by line and checks if any of the process names contain a banned process name. If a match is found, it extracts the Process ID (PID) using the getPID() method and terminates the process using the terminateProcess() method.
 
-### `getPID(String tasklistOutput)`
+`getPID(String tasklistOutput)`
 
 This method extracts the Process ID (PID) from the output of the tasklist command. It takes a line of tasklist output as input. Splits the line into parts using whitespace as a delimiter and returns the second part which represents the PID.
 
-### `terminateProcess(int pid)`
+`terminateProcess(int pid)`
 
 This method is responsible for terminating a process given its Process ID (PID). It executes the taskkill command using ProcessBuilder with appropriate parameters (/F for forceful termination and /PID to specify the PID). Waits for the process to complete using process.waitFor(). Prints a message indicating that a process has been terminated.
 
