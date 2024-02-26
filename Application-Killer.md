@@ -1,0 +1,1 @@
+This is the page for the documentation for the Application Killer.
