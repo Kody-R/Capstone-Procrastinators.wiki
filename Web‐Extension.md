@@ -30,8 +30,11 @@ This script contains the major chunk of the logic of the interactions with the w
 ### socket.onclose() 
 - This handles the closing of the web socket connection between the desktop application and the web extension and will log that closing or error if the extension fails to connect to the desktop application. 
 
-### setInterval()
+### setInterval() *Initialize Websocket*
 - This is the current way we are keeping the persistent connection between the desktop application and the web extension. By sending a message very 5 seconds this means that the web extension's service worker will never to inactive, which was causing the web extension and the desktop application to lose connection from each other.
+
+### setInterval() *onInstalled*
+- This is used for re-establishing connection between the desktop application and the web extension, if a the connection has been lost. It will does this by trying to reconnect every 5 seconds once the connection has been closed. 
 
 ## manifest.json
 This is the required manifest file for the extension to be able to be downloaded and also lists the permissions required and declaring of the scripts with their general functionalities so that they can run in accordance to what they are supposed to do. 
