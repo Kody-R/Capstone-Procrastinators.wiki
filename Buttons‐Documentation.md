@@ -54,3 +54,6 @@ Last:
 }`
 
 Once all of this is set up you will have intercommunication between the main and render processes of the electron application using a button. You can change what data is being sent by adding different parameters into your callbacks etc...
+
+## FileDialog
+The file dialog for choosing executable files to block is based on a modified version of the "node-file-dialog" package. (Found [here](https://github.com/LiterallyANoodle/node-file-dialog)) It is called via button press at the session creation screen.
