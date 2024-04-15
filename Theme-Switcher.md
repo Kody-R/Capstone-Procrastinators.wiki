@@ -1,4 +1,3 @@
-# **Theme Switcher HTML/CSS**
 ## HTML Documentation:
 ### Theme Selector Dropdown HTML Code
 
