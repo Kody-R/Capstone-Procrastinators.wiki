@@ -6,8 +6,8 @@ This HTML code provides a dropdown menu for selecting different color themes. Us
 
 **Usage:**
 1.  Copy the provided HTML code into your HTML file (index.html or any other relevant file).
-2. Ensure that the <select> element with the ID themeSelector is included in the <nav> or any appropriate section of your webpage.
-3. Modify the <option> elements inside the <select> to add or remove color themes as needed.
+2. Ensure that the '<select>' element with the ID 'themeSelector' is included in the '<nav>' or any appropriate section of your webpage.
+3. Modify the <option> elements inside the '<select>' to add or remove color themes as needed.
 4. Include the necessary CSS and JavaScript code to handle theme selection and apply the selected theme to the webpage.
 
 ## CSS Documentation:
@@ -15,7 +15,7 @@ This HTML code provides a dropdown menu for selecting different color themes. Us
 ### Theme Styles CSS Code
 
 **Description:**
-This CSS code defines styles for different color themes used in the theme selector dropdown. Each color theme is defined using CSS custom properties (--clr-body-bg, --clr-card-bg, --clr-text, --clr-heading) to control background colors, text colors, and other visual elements.
+This CSS code defines styles for different color themes used in the theme selector dropdown. Each color theme is defined using CSS custom properties '(--clr-body-bg, --clr-card-bg, --clr-text, --clr-heading)' to control background colors, text colors, and other visual elements.
 
 **Usage:**
 1. Copy the provided CSS code into your CSS file (style.css or any other relevant file).
