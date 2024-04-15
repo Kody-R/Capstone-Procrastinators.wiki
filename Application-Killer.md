@@ -27,6 +27,11 @@ The program starts by populating the bannedProcesses list with the names of proc
 3. The program will start monitoring and terminating the specified processes.
 
 
-## Customization
-You can customize the list of banned processes by adding or removing entries in the `bannedProcesses` list.
-Adjust the interval of process checking by modifying the delay value in the `timer.schedule` method call.
+## App Selection
+The Desktop Application has the App Killer incorporated into it, allowing the user to simply select which apps they want to block during the creation of a session. The user will click on the checkbox of the apps they want to block and the application will send a list to the App Killer. A safeguard has been built in where if the user selects no apps, then all apps will be added to the list as a way to mitigate any means of tricking or rigging the system. 
+
+By default the list of blocked applications are:
+
+`['Firefox.exe', 'MsEdge.exe','Opera.exe']`
+
+These are all blocked from the start as a way to make the user use Google Chrome and the web extension with our application.
