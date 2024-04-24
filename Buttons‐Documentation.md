@@ -57,3 +57,5 @@ Once all of this is set up you will have intercommunication between the main and
 
 ## FileDialog
 The file dialog for choosing executable files to block is based on a modified version of the "node-file-dialog" package. (Found [here](https://github.com/LiterallyANoodle/node-file-dialog)) It is called via button press at the session creation screen.
+
+Once open, the windows file dialog is launched with the option to filter by files ending with .exe or All Files. The user can select any executables they wish to block and add them to the list here. Once selected, the names are added to the string that is sent to the Java ApplicationKiller.
