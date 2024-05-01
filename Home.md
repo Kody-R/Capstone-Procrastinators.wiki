@@ -1,1 +1,3 @@
-Welcome to the Capstone-Procrastinators wiki!
+Welcome to the ProcrastiNot Wiki!
+
+
